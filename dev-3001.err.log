@@ -1,0 +1,1275 @@
+[2mDefault inspector port 9229 not available, using 9230 instead
+[22m
+(node:37104) ExperimentalWarning: glob is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2m오전 1:13:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:13:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:13:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:13:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:13:11[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:13:12[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:13:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/admin">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 1:14:36[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:14:36[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:14:39[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:14:39[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:14:47[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:14:47[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:14:48[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 1:15:02[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:02[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:07[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:07[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:10[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:10[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/ope...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 1:15:13[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:22[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:22[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:15:54[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:16:22[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:16:22[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:16:28[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:16:28[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:16:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/admin">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 1:24:51[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot read properties of undefined (reading 'fetch')[39m
+      at Object.fetchAsset (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:155:42)
+      at handleImageOptimization (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/node_modules/vinext/src/server/image-optimization.ts:237:33)
+      at Object.fetch (C:/Users/an202/Desktop/랜딩페이지_애플/landing_apple/worker/index.ts:154:14)
+      at null.<anonymous> (workers/runner-worker/index.js:359:20)
+      at maybeCaptureError (workers/runner-worker/index.js:51:10)
+[2m오전 1:25:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:25:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+Received `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+Received `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:27:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `fill`.
+
+If you want to write it to the DOM, pass a string instead: fill="true" or fill={value.toString()}.
+[2m오전 1:27:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mReceived `true` for a non-boolean attribute `priority`.
+
+If you want to write it to the DOM, pass a string instead: priority="true" or priority={value.toString()}.
+[2m오전 1:52:27[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:07:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:08:13[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:08:18[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:08:21[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:09:50[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:51[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:52[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:09:53[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m오전 2:13:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/ope...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:13:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/ope...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:13:40[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/admin">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:14:06[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+[2m오전 2:18:58[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:18:59[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:19:05[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/admin">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:19:05[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/vlog">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:19:06[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/admin">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:19:07[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/admin">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:19:18[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mA tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRecoveryBoundary resetKey={0} onCatch={function handleDevRecoveryBoundaryCatch}>
+      <RedirectBoundary>
+        <RedirectErrorBoundary>
+          <NavigationCommitSignal renderId={0}>
+            <Slot id="route:/occ...">
+              <meta>
+              <title>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <meta>
+              <link>
+              <link>
+              <meta>
+              <LayoutSegmentProvider segmentMap={{children:[...]}}>
+                <Slot id="layout:/">
+                  <default>
+                    <link>
+                    <link>
+                    <link>
+                    <RemoveDuplicateServerCss>
+                    <default>
+                      <RootLayout>
+                        <html
+                          lang="ko"
+-                         data-hwp-extension="rhwp"
+-                         data-hwp-extension-version="0.8.2"
+                        >
+
+[2m오전 2:24:10[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)
+[2m오전 2:24:11[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vinext] RSC HMR error: Error: Connection closed.
+    at close (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2364:36)
+    at progress (http://localhost:3001/node_modules/.vite/deps/react-server-dom-webpack_client__browser.js?v=5f8af880:2437:28)

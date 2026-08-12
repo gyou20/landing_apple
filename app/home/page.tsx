@@ -14,7 +14,7 @@ import { loadVisiblePublishedCustomSections, PublishedCustomSections } from "../
 
 export async function generateMetadata(): Promise<Metadata> {
   const visibility = await publishedVisibility("page", "home");
-  return { title: "Aether One | Pro의 새로운 기준", description: "티타늄의 정교함과 몰입감 있는 디스플레이를 담은 Aether One 프리미엄 스마트폰.", robots: visibility.searchIndexable ? { index: true, follow: true } : { index: false, follow: false } };
+  return { title: "Home", description: "리뷰인하우스의 서비스와 인사이트를 소개합니다.", robots: visibility.searchIndexable ? { index: true, follow: true } : { index: false, follow: false } };
 }
 
 function HomeNavigation({ items, direct = false }: { items: PublicNavigationItem[]; direct?: boolean }) {
@@ -34,7 +34,7 @@ function SectionTwo({ standalone = false }: { standalone?: boolean }) {
     >
       <span className="section-index section-index-two" aria-hidden="true" data-testid="section-index-two">Section 02</span>
       <div className="section-two-scrim" aria-hidden="true" />
-      <div id="section-two-title" className="sr-only">Aether OS</div>
+      <div id="section-two-title" className="sr-only">리뷰인하우스 서비스</div>
       <SectionTwoContent />
     </section>
   );

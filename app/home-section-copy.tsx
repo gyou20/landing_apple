@@ -49,7 +49,7 @@ export function SectionTwoContent() {
         <br />
         {section.description}
       </p>
-      <div className="section-two-meta" aria-label="Aether OS 주요 특징">
+      <div className="section-two-meta" aria-label="리뷰인하우스 주요 특징">
         <span>Adaptive UI</span>
         <span>120Hz Motion</span>
         <span>Private by design</span>

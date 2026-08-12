@@ -8,7 +8,7 @@ import { PublishedCustomSections } from "../published-custom-sections";
 
 export async function generateMetadata(): Promise<Metadata> {
   const visibility = await publishedVisibility("page", "contact");
-  return { title: "Contact", description: "브랜드 전략, 캠페인, 디지털 경험에 관한 프로젝트를 Aether와 시작하세요.", robots: visibility.searchIndexable ? { index: true, follow: true } : { index: false, follow: false } };
+  return { title: "Contact", description: "리뷰인하우스에 프로젝트를 문의하세요.", robots: visibility.searchIndexable ? { index: true, follow: true } : { index: false, follow: false } };
 }
 
 export default async function ContactPage() {
@@ -37,8 +37,8 @@ export default async function ContactPage() {
           <br />
           해결하고 싶은 문제를 함께 정의합니다.
         </p>
-        <a className="route-page-cta" href="mailto:hello@aether.studio">
-          hello@aether.studio
+        <a className="route-page-cta" href="mailto:hello@review-inhouse.example">
+          hello@review-inhouse.example
           <span aria-hidden="true">↗</span>
         </a>
       </section>

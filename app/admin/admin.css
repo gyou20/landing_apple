@@ -1,4 +1,16 @@
 .admin-login-screen { min-height: 100svh; display: grid; place-items: center; padding: 32px; background: #050607; color: #f7f7f5; }
+.admin-seo-scripts { display: grid; gap: 24px; padding-top: 28px; }
+.admin-seo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.admin-seo-grid h3 { margin: 0 0 18px; font-size: 22px; }
+.admin-script-list { display: grid; margin: 18px 0; border-top: 1px solid rgba(17,17,15,.18); }
+.admin-script-list button { display: grid; gap: 5px; padding: 14px 0; border: 0; border-bottom: 1px solid rgba(17,17,15,.14); background: transparent; text-align: left; cursor: pointer; }
+.admin-script-list small, .admin-version-row small { color: rgba(17,17,15,.52); font-size: 11px; }
+.admin-code-diff { max-height: 420px; overflow: auto; padding: 16px; background: #11110f; color: #f0ede5; font-size: 12px; line-height: 1.6; white-space: pre-wrap; }
+.admin-code-diff code { display: block; }
+.admin-code-diff .diff-add { background: rgba(170,255,120,.22); color: #d7ffc2; }
+.admin-code-diff .diff-remove { background: rgba(255,100,100,.22); color: #ffc2c2; }
+.admin-version-row { display: grid; gap: 4px; padding: 12px 0; border-top: 1px solid rgba(17,17,15,.14); }
+@media (max-width: 900px) { .admin-seo-grid { grid-template-columns: 1fr; } }
 .admin-login-card { width: min(100%, 520px); padding: clamp(28px, 5vw, 64px); border: 1px solid rgba(247,247,245,.16); background: #0d1011; box-shadow: 0 30px 100px rgba(0,0,0,.35); }
 .admin-login-card h1, .admin-dashboard-intro h2, .admin-topbar h1, .admin-panel-heading h2, .admin-editor-heading h2, .admin-image-copy h1 { margin: 0; letter-spacing: -.07em; line-height: .95; }
 .admin-login-card h1 { max-width: 390px; font-size: clamp(38px, 6vw, 72px); }
@@ -618,3 +630,4 @@
 @media (max-width: 720px) {
   .admin-section-selection-actions { align-items: flex-start; flex-direction: column; }
 }
+.admin-reference-preview-link{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 18px;padding:14px 16px;border:1px solid #dce6e2;border-radius:12px;background:#f5faf8}.admin-reference-preview-link a{color:#146b58;font-weight:700;text-decoration:none}.admin-reference-preview-link small{color:#66717c}

@@ -10,7 +10,7 @@ import { SiteHeader } from "../site-header";
 
 export async function generateMetadata(): Promise<Metadata> {
   const visibility = await publishedVisibility("page", "vlog");
-  return { title: "Marketing Vlog", description: "브랜드 전략, 광고 크리에이티브, 문화와 마케팅에 관한 Aether의 관점과 기록.", robots: visibility.searchIndexable ? { index: true, follow: true } : { index: false, follow: false } };
+  return { title: "Blog", description: "리뷰인하우스의 관점과 기록.", robots: visibility.searchIndexable ? { index: true, follow: true } : { index: false, follow: false } };
 }
 
 const STATIC_TOPICS = [
@@ -54,7 +54,7 @@ export default async function VlogPage() {
       </section>
 
       <PublishedCustomSections pageId="vlog" />
-      <footer className="route-page-foot"><span>Page 03 · Vlog</span><span>Aether editorial archive</span></footer>
+      <footer className="route-page-foot"><span>Page 03 · Blog</span><span>리뷰인하우스 아카이브</span></footer>
     </main>
   );
 }

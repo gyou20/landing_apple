@@ -21,7 +21,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
   homeSections: [
     {
       id: "home-section-01",
-      eyebrow: "Aether One Pro",
+      eyebrow: "리뷰인하우스",
       headlinePrimary: "깊이를 넘어,",
       headlineAccent: "경험이 되다.",
       subheadline: "항공우주 등급 티타늄의 섬세한 질감.",
@@ -30,7 +30,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
     },
     {
       id: "home-section-02",
-      eyebrow: "Aether OS · Inside",
+      eyebrow: "리뷰인하우스 · Inside",
       headlinePrimary: "화면의 경계가",
       headlineAccent: "사라지는 순간.",
       subheadline: "당신이 선택한 화면에서 새로운 경험이 이어집니다.",

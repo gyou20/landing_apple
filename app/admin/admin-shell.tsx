@@ -6,6 +6,7 @@ import type { HomeSectionContent, SiteContent } from "../site-content";
 import { saveSiteContent, useSiteContent } from "../use-site-content";
 import { ImageProcessor } from "./image-processor";
 import { AssetUsagePanel } from "./asset-usage-panel";
+import { SeoScriptsPanel } from "./seo-scripts-panel";
 import { ChangeHistoryPanel } from "./change-history-panel";
 import { SectionBackgroundUploader } from "./section-background-uploader";
 import { moveSelectedItems, type SectionSelectionMovement } from "./section-selection-order";
@@ -13,7 +14,7 @@ import type { SectionBlock, SectionContent } from "../../db/content-sections";
 import type { ContactSubmissionRecord } from "../../db/contact-submissions";
 import { SECTION_TEMPLATE_REGISTRY, getSectionTemplateDefinition, type SectionTemplateId, type SectionTemplateItem } from "../../lib/section-templates";
 
-type AdminSection = "dashboard" | "pages" | "vlog" | "archive" | "trash" | "history" | "contact" | "assets";
+type AdminSection = "dashboard" | "pages" | "vlog" | "archive" | "trash" | "history" | "contact" | "assets" | "seo";
 type Status = "draft" | "published" | "deleted";
 type OrderList = "pages" | "vlog" | "sections";
 type VisibilityState = { menuVisible: boolean; searchIndexable: boolean };
@@ -92,7 +93,21 @@ type AdminArticle = {
 const PUBLIC_DEFAULT = { menuVisible: true, searchIndexable: true };
 const DRAFT_VLOG_DEFAULT = { menuVisible: false, searchIndexable: false };
 
+const REFERENCE_SECTION_DEFAULTS = { services: ["Services hero", "GA4 구축·컨설팅", "GA4/GTM 교육", "GA 기업교육 고객사", "Services CTA"], about: ["About hero", "Story split", "Working principles", "About CTA"], contact: ["Contact hero", "Contact form", "Contact information", "Contact CTA"], blog: ["Blog hero", "Sub blog 1", "Sub blog 2", "Google Tag Manager guide", "Blog CTA"] } as const;
+function referenceSectionsFor(pageId: string): AdminPageSection[] {
+  const type = pageId.split("-").slice(-1)[0] as keyof typeof REFERENCE_SECTION_DEFAULTS;
+  const titles = REFERENCE_SECTION_DEFAULTS[type];
+  return titles ? titles.map((title, index) => ({ id: `${pageId}-section-${index}`, title, visibility: PUBLIC_DEFAULT })) : [];
+}
+const REFERENCE_SUBPAGES: AdminPageItem[] = [
+  ...(["services", "about", "contact", "blog"] as const).map((section) => ({ id: `occamdata-${section}`, title: `Occamdata형 ${section}`, slug: `/occamdata/${section}`, type: "Reference subpage", status: "published" as const, visibility: PUBLIC_DEFAULT, sections: [] })),
+  ...(["services", "about", "contact", "blog"] as const).map((section) => ({ id: `openai-ads-${section}`, title: `OpenAI Ads형 ${section}`, slug: `/openai-ads/${section}`, type: "Reference subpage", status: "published" as const, visibility: PUBLIC_DEFAULT, sections: [] })),
+];
+
 const INITIAL_PAGES: AdminPageItem[] = [
+  ...REFERENCE_SUBPAGES,
+  { id: "occamdata", title: "Occamdata형 서비스", slug: "/occamdata", type: "Reference landing", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "occamdata-hero", title: "Orange media hero" }, { id: "occamdata-services", title: "Service cards" }, { id: "occamdata-split", title: "Image text split" }, { id: "occamdata-cta", title: "Orange CTA" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
+  { id: "openai-ads", title: "OpenAI Ads형 Growth Lab", slug: "/openai-ads", type: "Reference landing", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "ads-hero", title: "Minimal media hero" }, { id: "ads-values", title: "Value cards" }, { id: "ads-steps", title: "Steps with media" }, { id: "ads-trust", title: "Trust cards" }, { id: "ads-final", title: "Final CTA" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
   { id: "home", title: "Home", slug: "/home", type: "홈페이지", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "home-section-01", title: "Section 01" }, { id: "home-section-02", title: "Section 02" }, { id: "home-section-03", title: "Section 03" }, { id: "home-section-04", title: "Section 04" }, { id: "home-section-05", title: "Section 05" }, { id: "home-section-06", title: "Section 06" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
   { id: "contact", title: "Contact", slug: "/contact", type: "Contact", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "contact-intro", title: "Contact intro" }, { id: "contact-form", title: "Contact form" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
   { id: "vlog", title: "Vlog", slug: "/vlog", type: "Vlog index", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "vlog-intro", title: "Vlog intro" }, { id: "vlog-article-list", title: "Article list" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
@@ -113,6 +128,7 @@ const NAV_ITEMS: Array<{ id: AdminSection; label: string; description: string }>
   { id: "history", label: "변경 이력", description: "최근 콘텐츠 수정 기록" },
   { id: "contact", label: "Contact", description: "페이지와 문의함" },
   { id: "assets", label: "이미지", description: "브라우저 이미지 변환" },
+  { id: "seo", label: "SEO · 분석", description: "메타데이터·스크립트·버전 관리" },
 ];
 
 function reorderItemById<T extends { id: string }>(items: T[], sourceId: string, targetId: string) {
@@ -292,7 +308,7 @@ export function AdminShell({ user }: { user: AdminUser }) {
         visibility: visibilityRecords.find((item) => item.entityType === "page" && item.entityId === record.id)?.draft ?? PUBLIC_DEFAULT,
       }));
       setPages((current) => [
-        ...current.filter((page) => !page.id.startsWith("page-")).map((page) => ({ ...page, sections: orderedSections(page.id, [...page.sections.filter((section) => !section.id.startsWith("section-")), ...dynamicSections(page.id)]) })),
+        ...current.filter((page) => !page.id.startsWith("page-")).map((page) => ({ ...page, sections: orderedSections(page.id, [...(page.sections.length ? page.sections : referenceSectionsFor(page.id)), ...dynamicSections(page.id)]) })),
         ...createdPages,
       ]);
       console.info("[page:admin-hydrated]", { pageCount: createdPages.length, sectionCount: sectionRecords.length, orderCount: sectionOrderRecords.length });
@@ -1011,6 +1027,7 @@ export function AdminShell({ user }: { user: AdminUser }) {
         {activeSection === "history" && <ChangeHistoryPanel />}
         {activeSection === "contact" && <ContactPanel records={contactSubmissions} loading={contactLoading} error={contactError} onReload={() => void loadContactInbox()} onStatusChange={(id, status) => void updateContactStatus(id, status).catch((cause) => setContactError(cause instanceof Error ? cause.message : "문의 상태를 변경하지 못했습니다."))} />}
         {activeSection === "assets" && <div className="admin-assets-panel"><ImageProcessor authenticated={true} /><AssetUsagePanel /></div>}
+        {activeSection === "seo" && <SeoScriptsPanel />}
       </section>
       {publishPreview && <PublishPreviewDialog preview={publishPreview} publishing={publishing} onCancel={() => setPublishPreview(null)} onConfirm={() => { setPublishPreview(null); void publishBackgrounds(); }} />}
       {deleteDialogTargets && <DeleteConfirmationDialog count={deleteDialogTargets.length} onCancel={() => setDeleteDialogTargets(null)} onConfirm={confirmDelete} />}
@@ -1186,6 +1203,7 @@ function PageEditor({ page, index, total, siteContent, onSiteContentChange, onCh
 
   return (
     <section className="admin-editor-panel">
+      <div className="admin-reference-preview-link"><a href={page.slug} target="_blank" rel="noreferrer">공개 페이지 미리보기 ↗</a><small>현재 공개 화면의 실제 섹션과 경로를 확인합니다.</small></div>
       <EditorHeading eyebrow="페이지 에디터" title={page.title} status={page.status} />
       <div className="admin-page-editor-scope"><strong>페이지 설정</strong><span>페이지 제목, 공개 경로, 유형과 공개 여부를 관리합니다.</span></div>
       <div className="admin-form">

@@ -1,0 +1,3614 @@
+[run-vinext] start {
+  platform: 'win32',
+  node: 'v22.14.0',
+  command: 'dev',
+  cliFound: true,
+  wranglerLog: 'C:\\Users\\an202\\Desktop\\랜딩페이지_애플\\landing_apple\\.wrangler\\wrangler.log'
+}
+
+  vinext dev  (Vite 8.0.13)
+
+Using secrets defined in .env.local
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3001[22m/[39m
+  [32m➜[39m  [1mDebug[22m:   [2m[33mhttp://localhost:[1m3001[22m[2m/__debug[39m[22m
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+ GET /about 200 in 1.2s (compile: 1786551184.6s, render: 1.2s)
+ GET /services/ga4-setup 200 in 1.3s (compile: 1786551184.6s, render: 1.3s)
+ GET /vlog 200 in 1.4s (compile: 1786551184.7s, render: 1.2s)
+ GET /services 200 in 1.2s (compile: 1786551184.7s, render: 1.0s)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /admin 200 in 1.6s (compile: 1786551184.7s, render: 1.4s)
+ GET /admin 200 in 1.5s (compile: 1786551184.8s, render: 1.3s)
+ GET /services/education 200 in 325ms (compile: 1786551184.6s, render: 244ms)
+ GET /contact 200 in 329ms (compile: 1786551184.7s, render: 181ms)
+ GET /home 200 in 381ms (compile: 1786551184.7s, render: 209ms)
+ GET /services/ga4-setup 200 in 325ms (compile: 1786551184.7s, render: 139ms)
+ GET /services 200 in 316ms (compile: 1786551184.7s, render: 134ms)
+ GET /admin 200 in 231ms (compile: 1786551184.7s, render: 75ms)
+ GET /services 200 in 141ms (compile: 1786551184.6s, render: 84ms)
+ GET /admin 200 in 132ms (compile: 1786551184.6s, render: 51ms)
+ GET /admin 200 in 85ms (compile: 1786551184.6s, render: 48ms)
+ GET /admin 200 in 68ms (compile: 1786551184.6s, render: 45ms)
+ GET /admin 200 in 64ms (compile: 1786551184.6s, render: 41ms)
+ GET /openai-ads 200 in 2.5s (compile: 1786551184.7s, render: 2.3s)
+ GET /occamdata 200 in 1.4s (compile: 1786551184.6s, render: 1.4s)
+ GET /openai-ads 200 in 116ms (compile: 1786551184.6s, render: 72ms)
+ GET /occamdata 200 in 116ms (compile: 1786551184.6s, render: 65ms)
+ GET /occamdata 200 in 82ms (compile: 1786551184.6s, render: 56ms)
+ GET /occamdata 200 in 65ms (compile: 1786551184.6s, render: 41ms)
+[2m오전 1:13:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mnext/image[32m[39m
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 22ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 51ms
+ GET /api/admin/visibility 200 in 52ms
+ GET /api/admin/section-order 200 in 49ms
+ GET /api/admin/visibility 200 in 54ms
+ GET /api/admin/sections 200 in 52ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 54ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 20ms
+ GET /api/admin/deletions 200 in 19ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 32ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 49ms
+ GET /api/admin/visibility 200 in 51ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/sections 200 in 58ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/vlogs 200 in 68ms
+ GET /api/admin/section-order 200 in 72ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 48ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 42ms
+ GET /api/admin/deletions 200 in 42ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/contact-submissions?limit=100 200 in 49ms
+ GET /api/admin/pages 200 in 57ms
+ GET /api/admin/visibility 200 in 56ms
+ GET /api/admin/sections 200 in 55ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 64ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/section-order 200 in 74ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/vlogs 200 in 55ms
+ GET /api/admin/visibility 200 in 55ms
+ GET /api/admin/visibility 200 in 56ms
+ GET /api/admin/deletions 200 in 52ms
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 57ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 63ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/section-order 200 in 47ms
+ GET /api/admin/visibility 200 in 44ms
+ GET /api/admin/sections 200 in 47ms
+ GET /api/admin/vlogs 200 in 47ms
+ GET /api/admin/visibility 200 in 47ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 52ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 46ms
+ GET /api/admin/sections 200 in 44ms
+ GET /api/admin/visibility 200 in 47ms
+ GET /api/admin/contact-submissions?limit=100 200 in 51ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 55ms
+ GET /api/admin/vlogs 200 in 54ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/deletions 200 in 24ms
+ GET /api/admin/visibility 200 in 24ms
+ GET /api/admin/visibility 200 in 25ms
+ GET /api/site/section-backgrounds 200 in 17ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 35ms
+ GET /api/admin/contact-submissions?limit=100 200 in 39ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/section-order 200 in 46ms
+ GET /api/admin/visibility 200 in 49ms
+ GET /api/admin/sections 200 in 49ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 58ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 50ms
+ GET /api/admin/deletions 200 in 31ms
+ GET /api/admin/visibility 200 in 52ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 31ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 54ms
+ GET /api/admin/visibility 200 in 53ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/sections 200 in 65ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/section-order 200 in 74ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/vlogs 200 in 62ms
+ GET /api/admin/visibility 200 in 50ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 53ms
+ GET /api/admin/deletions 200 in 51ms
+ GET /occamdata 200 in 45ms (compile: 1786551184.5s, render: 32ms)
+ GET /occamdata 200 in 44ms (compile: 1786551184.5s, render: 34ms)
+ GET /openai-ads 200 in 44ms (compile: 1786551184.5s, render: 35ms)
+ GET /services 200 in 40ms (compile: 1786551184.5s, render: 29ms)
+ GET /occamdata 200 in 97ms (compile: 1786551184.6s, render: 72ms)
+ GET /openai-ads 200 in 59ms (compile: 1786551184.6s, render: 42ms)
+ GET /occamdata 200 in 65ms (compile: 1786551184.6s, render: 46ms)
+ GET /services?_rsc=9QEbijTCzOeKY_yq 200 in 58ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 50ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads 200 in 86ms (compile: 1786551184.6s, render: 67ms)
+ GET /openai-ads 200 in 65ms (compile: 1786551184.6s, render: 46ms)
+ GET /services?_rsc=tyN2X9pi-Ahd_ene 200 in 53ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 51ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/education?_rsc=9QEbijTCzOeKY_yq 200 in 58ms (compile: 1786551184.6s, render: 0ms)
+ GET /blog?_rsc=9QEbijTCzOeKY_yq 200 in 45ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin 200 in 71ms (compile: 1786551184.6s, render: 48ms)
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/contact-submissions?limit=100 200 in 61ms
+ GET /api/admin/pages 200 in 57ms
+ GET /api/admin/visibility 200 in 66ms
+ GET /api/admin/sections 200 in 64ms
+ GET /api/admin/vlogs 200 in 64ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/section-order 200 in 70ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 26ms
+ GET /api/admin/visibility 200 in 27ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 35ms
+ GET /occamdata 200 in 50ms (compile: 1786551184.6s, render: 33ms)
+[2m오전 1:25:41[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 1:25:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /occamdata?_rsc 200 in 672ms (compile: 1786551184.9s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 675ms (compile: 1786551184.9s, render: 0ms)
+ GET /services?_rsc 200 in 653ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 652ms (compile: 1786551184.9s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 647ms (compile: 1786551184.9s, render: 0ms)
+ GET /occamdata?_rsc 200 in 646ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 645ms (compile: 1786551184.9s, render: 0ms)
+ GET /about?_rsc 200 in 559ms (compile: 1786551184.8s, render: 0ms)
+ GET /contact?_rsc 200 in 656ms (compile: 1786551185.0s, render: 0ms)
+ GET /admin?_rsc 200 in 260ms (compile: 1786551184.7s, render: 0ms)
+[2m오전 1:25:42[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 1:25:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /services/education?_rsc 200 in 565ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 564ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata?_rsc 200 in 557ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 431ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 200 in 432ms (compile: 1786551184.7s, render: 0ms)
+ GET /vlog?_rsc 200 in 564ms (compile: 1786551185.0s, render: 0ms)
+ GET /home?_rsc 200 in 561ms (compile: 1786551185.0s, render: 0ms)
+ GET /admin?_rsc 200 in 223ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 436ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 411ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 129ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 127ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 130ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 129ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 128ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /contact?_rsc 200 in 153ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 172ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/education?_rsc 200 in 174ms (compile: 1786551184.6s, render: 0ms)
+ GET /about?_rsc 200 in 174ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 184ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 184ms (compile: 1786551184.7s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 72ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /vlog?_rsc 200 in 238ms (compile: 1786551184.7s, render: 0ms)
+ GET /home?_rsc 200 in 237ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 200 in 235ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 242ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 239ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 239ms (compile: 1786551184.8s, render: 0ms)
+ GET /services?_rsc 200 in 153ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 158ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 155ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 158ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 174ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 200 in 172ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 100ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 135ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 144ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 200 in 139ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 167ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 130ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 96ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 96ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 65ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 63ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 58ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 61ms (compile: 1786551184.6s, render: 0ms)
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[vite] program reload
+[2m오전 1:26:48[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 1:26:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/reference-pages.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /occamdata?_rsc 200 in 670ms (compile: 1786551184.9s, render: 0ms)
+ GET /occamdata?_rsc 200 in 640ms (compile: 1786551184.9s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 676ms (compile: 1786551184.9s, render: 0ms)
+ GET /about?_rsc 200 in 660ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 656ms (compile: 1786551184.9s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 652ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 650ms (compile: 1786551184.9s, render: 0ms)
+ GET /services/education?_rsc 200 in 515ms (compile: 1786551184.8s, render: 0ms)
+ GET /contact?_rsc 200 in 475ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 230ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[vlog:public-list-loaded] { count: 2 }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /services/ga4-setup?_rsc 200 in 267ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 267ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 264ms (compile: 1786551184.6s, render: 0ms)
+ GET /vlog?_rsc 200 in 266ms (compile: 1786551184.7s, render: 0ms)
+ GET /home?_rsc 200 in 269ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 267ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 131ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 131ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 130ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 134ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 131ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 89ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 110ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 111ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 113ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 141ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 122ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 52ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata 200 in 55ms (compile: 1786551184.6s, render: 37ms)
+ GET /occamdata/blog/google-tag-manager/943/ 308 in 16ms
+ GET /occamdata/blog/google-tag-manager/943 404 in 9ms
+ GET /occamdata/blog/subblog1 200 in 53ms (compile: 1786551184.6s, render: 36ms)
+ GET /occamdata/blog/google-tag-manager/943 404 in 9ms
+ GET /occamdata/blog/google-tag-manager/943 404 in 14ms
+[vite] program reload
+[vite] program reload
+ GET /occamdata/blog/google-tag-manager/943 200 in 51ms (compile: 1786551184.6s, render: 35ms)
+ GET /occamdata 200 in 52ms (compile: 1786551184.5s, render: 40ms)
+ GET /occamdata/services 200 in 83ms (compile: 1786551184.6s, render: 66ms)
+ GET /occamdata/about 200 in 45ms (compile: 1786551184.5s, render: 32ms)
+ GET /occamdata/contact 200 in 37ms (compile: 1786551184.5s, render: 26ms)
+ GET /occamdata/blog 200 in 42ms (compile: 1786551184.5s, render: 28ms)
+ GET /occamdata/blog/subblog1 200 in 39ms (compile: 1786551184.5s, render: 26ms)
+ GET /occamdata/blog/google-tag-manager/943 200 in 71ms (compile: 1786551184.6s, render: 52ms)
+ GET /openai-ads 200 in 50ms (compile: 1786551184.5s, render: 37ms)
+ GET /openai-ads/services 200 in 43ms (compile: 1786551184.5s, render: 30ms)
+ GET /openai-ads/about 200 in 49ms (compile: 1786551184.6s, render: 32ms)
+ GET /openai-ads/contact 200 in 47ms (compile: 1786551184.5s, render: 36ms)
+ GET /openai-ads/blog 200 in 38ms (compile: 1786551184.5s, render: 27ms)
+ GET /openai-ads/blog/subblog2 200 in 35ms (compile: 1786551184.5s, render: 24ms)
+ GET /openai-ads/blog/google-tag-manager/943 200 in 37ms (compile: 1786551184.5s, render: 26ms)
+[2m오전 1:28:46[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 1:28:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+[2m오전 1:28:47[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 1:28:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+ GET /occamdata/blog/subblog1?_rsc 200 in 551ms (compile: 1786551184.8s, render: 0ms)
+ GET /services?_rsc 200 in 533ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 533ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 533ms (compile: 1786551184.8s, render: 0ms)
+ GET /contact?_rsc 200 in 436ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata?_rsc 200 in 581ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata?_rsc 200 in 560ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 595ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 566ms (compile: 1786551184.8s, render: 0ms)
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /services/ga4-setup?_rsc 200 in 419ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 642ms (compile: 1786551185.0s, render: 0ms)
+ GET /occamdata?_rsc 200 in 484ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/education?_rsc 200 in 424ms (compile: 1786551184.8s, render: 0ms)
+ GET /about?_rsc 200 in 416ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 353ms (compile: 1786551184.7s, render: 0ms)
+ GET /vlog?_rsc 200 in 390ms (compile: 1786551184.8s, render: 0ms)
+ GET /home?_rsc 200 in 387ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 426ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 230ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /services/education?_rsc 200 in 177ms (compile: 1786551184.6s, render: 0ms)
+ GET /contact?_rsc 200 in 183ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 200 in 188ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 186ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 189ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 189ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 197ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+ GET /services/ga4-setup?_rsc 200 in 207ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 204ms (compile: 1786551184.6s, render: 0ms)
+ GET /about?_rsc 200 in 207ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 211ms (compile: 1786551184.6s, render: 0ms)
+ GET /vlog?_rsc 200 in 210ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 214ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 122ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /services/ga4-setup?_rsc 200 in 245ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 245ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 247ms (compile: 1786551184.6s, render: 0ms)
+ GET /home?_rsc 200 in 276ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 243ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 168ms (compile: 1786551184.7s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 166ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 188ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 186ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 176ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 161ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 157ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 117ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 117ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 130ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 145ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 151ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 120ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 109ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 135ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 103ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 54ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 47ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 42ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 41ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata 200 in 58ms (compile: 1786551184.5s, render: 43ms)
+ GET /occamdata 200 in 213ms (compile: 1786551184.6s, render: 167ms)
+ GET /occamdata 200 in 73ms (compile: 1786551184.6s, render: 48ms)
+ GET /services?_rsc=9QEbijTCzOeKY_yq 200 in 72ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 48ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata 200 in 84ms (compile: 1786551184.6s, render: 54ms)
+ GET /occamdata/services 200 in 58ms (compile: 1786551184.6s, render: 37ms)
+ GET /occamdata 200 in 63ms (compile: 1786551184.6s, render: 46ms)
+[2m오전 2:09:25[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:09:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /admin?_rsc 200 in 385ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 383ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 382ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 382ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 386ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata?_rsc 200 in 386ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 295ms (compile: 1786551184.7s, render: 0ms)
+ GET /contact?_rsc 200 in 386ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 156ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /occamdata/blog/subblog1?_rsc 200 in 226ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/education?_rsc 200 in 226ms (compile: 1786551184.6s, render: 0ms)
+ GET /about?_rsc 200 in 226ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 224ms (compile: 1786551184.6s, render: 0ms)
+ GET /vlog?_rsc 200 in 226ms (compile: 1786551184.7s, render: 0ms)
+ GET /home?_rsc 200 in 226ms (compile: 1786551184.7s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 115ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 121ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 120ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 123ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 144ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 193ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 125ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 115ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 127ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 117ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 93ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 122ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 82ms (compile: 1786551184.6s, render: 0ms)
+[2m오전 2:09:49[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mpage reload [39m[2mapp/occamdata/page.tsx[22m
+[2m오전 2:09:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] program reload
+[2m오전 2:09:49[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:09:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] program reload
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /occamdata?_rsc 404 in 1.5s
+ GET /openai-ads?_rsc 200 in 1.6s (compile: 1786551185.9s, render: 0ms)
+ GET /services?_rsc 200 in 1.6s (compile: 1786551185.9s, render: 0ms)
+ GET /admin?_rsc 200 in 1.6s (compile: 1786551185.9s, render: 0ms)
+ GET /about?_rsc 200 in 1.6s (compile: 1786551185.9s, render: 0ms)
+ GET /admin?_rsc 200 in 1.6s (compile: 1786551185.9s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 1.5s (compile: 1786551185.8s, render: 0ms)
+ GET /contact?_rsc 200 in 1.6s (compile: 1786551186.0s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[vlog:public-list-loaded] { count: 2 }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+[vite] hot updated:  virtual:vinext-rsc-entry
+ GET /admin?_rsc 200 in 908ms (compile: 1786551185.2s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 907ms (compile: 1786551185.2s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 708ms (compile: 1786551185.0s, render: 0ms)
+ GET /services?_rsc 200 in 705ms (compile: 1786551185.0s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 709ms (compile: 1786551185.0s, render: 0ms)
+ GET /services/education?_rsc 200 in 708ms (compile: 1786551185.1s, render: 0ms)
+ GET /vlog?_rsc 200 in 712ms (compile: 1786551185.1s, render: 0ms)
+ GET /home?_rsc 200 in 784ms (compile: 1786551185.2s, render: 0ms)
+ GET /admin?_rsc 200 in 245ms (compile: 1786551184.8s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /about?_rsc 200 in 195ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 404 in 200ms
+ GET /contact?_rsc 200 in 200ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 205ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 204ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 198ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 213ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 404 in 137ms
+ GET /services?_rsc 200 in 144ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 143ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 143ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 144ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+ GET /vlog?_rsc 200 in 198ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /occamdata/blog/subblog1?_rsc 200 in 297ms (compile: 1786551184.7s, render: 0ms)
+ GET /services/education?_rsc 200 in 296ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 295ms (compile: 1786551184.8s, render: 0ms)
+ GET /services?_rsc 200 in 297ms (compile: 1786551184.8s, render: 0ms)
+ GET /home?_rsc 200 in 308ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 404 in 122ms
+ GET /services/ga4-setup?_rsc 200 in 335ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 156ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 159ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 155ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 144ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 404 in 126ms
+ GET /admin?_rsc 200 in 154ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 119ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 147ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 404 in 110ms
+ GET /admin?_rsc 200 in 188ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 127ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 160ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 404 in 123ms
+ GET /openai-ads?_rsc 200 in 108ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 99ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 404 in 56ms
+ GET /admin?_rsc 200 in 69ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 39ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 41ms (compile: 1786551184.6s, render: 0ms)
+[vite] program reload
+[2m오전 2:10:00[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:10:00[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] program reload
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /openai-ads?_rsc 200 in 741ms (compile: 1786551185.1s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 737ms (compile: 1786551185.1s, render: 0ms)
+ GET /admin?_rsc 200 in 750ms (compile: 1786551185.1s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 748ms (compile: 1786551185.1s, render: 0ms)
+ GET /admin?_rsc 200 in 745ms (compile: 1786551185.1s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 741ms (compile: 1786551185.1s, render: 0ms)
+ GET /services/education?_rsc 200 in 614ms (compile: 1786551185.0s, render: 0ms)
+ GET /contact?_rsc 200 in 755ms (compile: 1786551185.2s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[vlog:public-list-loaded] { count: 2 }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+[vite] hot updated:  virtual:vinext-rsc-entry
+ GET /services?_rsc 200 in 661ms (compile: 1786551185.0s, render: 0ms)
+ GET /about?_rsc 200 in 660ms (compile: 1786551185.0s, render: 0ms)
+ GET /admin?_rsc 200 in 659ms (compile: 1786551185.0s, render: 0ms)
+ GET /admin?_rsc 200 in 843ms (compile: 1786551185.2s, render: 0ms)
+ GET /vlog?_rsc 200 in 667ms (compile: 1786551185.1s, render: 0ms)
+ GET /occamdata?_rsc 200 in 676ms (compile: 1786551185.0s, render: 0ms)
+ GET /home?_rsc 200 in 677ms (compile: 1786551185.1s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 124ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 115ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 121ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 125ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 128ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 114ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 99ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 97ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 97ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 106ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 108ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 110ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 55ms (compile: 1786551184.6s, render: 0ms)
+[2m오전 2:10:31[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:10:31[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2mapp/admin/admin-shell.tsx[22m
+[2m오전 2:10:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/admin/admin-shell.tsx[22m
+[vite] program reload
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 95ms
+ GET /api/admin/vlogs 200 in 95ms
+ GET /api/admin/visibility 200 in 100ms
+ GET /api/admin/sections 200 in 100ms
+ GET /api/admin/contact-submissions?limit=100 200 in 127ms
+ GET /api/admin/contact-submissions?limit=100 200 in 128ms
+ GET /api/admin/contact-submissions?limit=100 200 in 128ms
+ GET /api/admin/contact-submissions?limit=100 200 in 129ms
+ GET /api/admin/contact-submissions?limit=100 200 in 125ms
+ GET /api/admin/contact-submissions?limit=100 200 in 110ms
+ GET /api/admin/pages 200 in 124ms
+ GET /api/admin/pages 200 in 109ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 86ms
+ GET /api/admin/pages 200 in 87ms
+ GET /api/admin/pages 200 in 88ms
+ GET /api/admin/sections 200 in 91ms
+ GET /api/admin/contact-submissions?limit=100 200 in 93ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 116ms
+ GET /api/admin/deletions 200 in 119ms
+ GET /api/admin/section-order 200 in 114ms
+ GET /api/admin/visibility 200 in 118ms
+ GET /api/admin/visibility 200 in 120ms
+ GET /api/admin/visibility 200 in 120ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 121ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 70ms
+ GET /api/admin/sections 200 in 73ms
+ GET /api/admin/sections 200 in 73ms
+ GET /api/admin/visibility 200 in 71ms
+ GET /api/admin/section-order 200 in 69ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/visibility 200 in 85ms
+ GET /api/admin/visibility 200 in 86ms
+ GET /api/admin/deletions 200 in 83ms
+ GET /api/admin/visibility 200 in 88ms
+ GET /api/admin/sections 200 in 86ms
+ GET /api/admin/section-order 200 in 58ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 84ms
+ GET /api/admin/section-order 200 in 93ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 73ms
+ GET /api/admin/vlogs 200 in 76ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/vlogs 200 in 29ms
+ GET /api/admin/visibility 200 in 28ms
+ GET /api/admin/visibility 200 in 29ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 36ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 40ms
+ GET /api/admin/visibility 200 in 42ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 34ms
+ GET /api/admin/sections 200 in 33ms
+ GET /api/admin/deletions 200 in 35ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/section-order 200 in 39ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/visibility 200 in 39ms
+ GET /api/admin/vlogs 200 in 39ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 39ms
+ GET /api/admin/vlogs 200 in 37ms
+ GET /api/admin/visibility 200 in 41ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 42ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 41ms
+ GET /api/admin/section-order 200 in 40ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 42ms
+ GET /api/admin/vlogs 200 in 44ms
+ GET /api/admin/visibility 200 in 43ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 40ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 39ms
+ GET /api/admin/visibility 200 in 39ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 38ms
+ GET /api/admin/deletions 200 in 40ms
+ GET /api/admin/visibility 200 in 38ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/sections 200 in 44ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/vlogs 200 in 39ms
+ GET /api/admin/section-order 200 in 41ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 33ms
+ GET /api/admin/visibility 200 in 34ms
+ GET /api/admin/deletions 200 in 33ms
+[2m오전 2:10:51[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:10:51[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2mapp/admin/admin-shell.tsx[22m
+[2m오전 2:10:51[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/admin/admin-shell.tsx[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 178ms
+ GET /api/admin/sections 200 in 173ms
+ GET /api/admin/visibility 200 in 177ms
+ GET /api/admin/vlogs 200 in 173ms
+ GET /api/admin/section-order 200 in 172ms
+ GET /api/admin/contact-submissions?limit=100 200 in 184ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 21ms
+ GET /api/admin/deletions 200 in 20ms
+ GET /api/admin/visibility 200 in 22ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/visibility 200 in 77ms
+ GET /api/admin/sections 200 in 77ms
+ GET /api/admin/visibility 200 in 92ms
+ GET /api/admin/sections 200 in 84ms
+ GET /api/admin/vlogs 200 in 84ms
+ GET /api/admin/section-order 200 in 89ms
+ GET /api/admin/contact-submissions?limit=100 200 in 93ms
+ GET /api/admin/contact-submissions?limit=100 200 in 94ms
+ GET /api/admin/pages 200 in 93ms
+ GET /api/admin/pages 200 in 94ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/vlogs 200 in 95ms
+ GET /api/admin/section-order 200 in 95ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 47ms
+ GET /api/admin/visibility 200 in 47ms
+ GET /api/admin/visibility 200 in 49ms
+ GET /api/admin/visibility 200 in 49ms
+ GET /api/admin/visibility 200 in 50ms
+ GET /api/admin/deletions 200 in 48ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/deletions 200 in 49ms
+ GET /api/admin/contact-submissions?limit=100 200 in 49ms
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 64ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 47ms
+ GET /api/admin/contact-submissions?limit=100 200 in 48ms
+ GET /api/admin/contact-submissions?limit=100 200 in 48ms
+ GET /api/admin/sections 200 in 47ms
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 61ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 69ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 63ms
+ GET /api/admin/pages 200 in 64ms
+ GET /api/admin/section-order 200 in 67ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 68ms
+ GET /api/admin/visibility 200 in 80ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/vlogs 200 in 66ms
+ GET /api/admin/visibility 200 in 33ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/sections 200 in 40ms
+ GET /api/admin/visibility 200 in 44ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 39ms
+ GET /api/admin/visibility 200 in 40ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 36ms
+ GET /api/admin/section-order 200 in 35ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/sections 200 in 35ms
+ GET /api/admin/sections 200 in 36ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/visibility 200 in 35ms
+ GET /api/admin/section-order 200 in 35ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 31ms
+ GET /api/admin/vlogs 200 in 33ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/section-order 200 in 34ms
+ GET /api/admin/deletions 200 in 34ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 33ms
+ GET /api/admin/vlogs 200 in 34ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/vlogs 200 in 38ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 35ms
+ GET /api/admin/visibility 200 in 35ms
+ GET /api/admin/visibility 200 in 36ms
+ GET /api/admin/visibility 200 in 37ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/deletions 200 in 36ms
+ GET /api/admin/visibility 200 in 35ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 31ms
+ GET /api/admin/deletions 200 in 30ms
+ GET /api/admin/visibility 200 in 32ms
+ GET /api/admin/deletions 200 in 32ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 26ms
+ GET /occamdata 200 in 79ms (compile: 1786551184.5s, render: 64ms)
+ GET /occamdata/services 200 in 36ms (compile: 1786551184.5s, render: 27ms)
+ GET /occamdata/services/ga4-setup 200 in 37ms (compile: 1786551184.5s, render: 29ms)
+ GET /occamdata/blog/google-tag-manager/943 200 in 35ms (compile: 1786551184.5s, render: 25ms)
+ GET /openai-ads 200 in 46ms (compile: 1786551184.5s, render: 33ms)
+ GET /openai-ads/blog/subblog2 200 in 33ms (compile: 1786551184.5s, render: 24ms)
+[2m오전 2:11:20[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:11:20[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /services?_rsc 200 in 442ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 446ms (compile: 1786551184.8s, render: 0ms)
+ GET /about?_rsc 200 in 441ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 441ms (compile: 1786551184.8s, render: 0ms)
+ GET /home?_rsc 200 in 368ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 156ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 451ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/education?_rsc 200 in 449ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 454ms (compile: 1786551184.8s, render: 0ms)
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+ GET /occamdata/blog/subblog1?_rsc 200 in 189ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 190ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 186ms (compile: 1786551184.6s, render: 0ms)
+ GET /contact?_rsc 200 in 190ms (compile: 1786551184.6s, render: 0ms)
+ GET /vlog?_rsc 200 in 189ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 194ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 94ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 93ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 93ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 93ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 92ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 73ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 81ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 84ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 84ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 80ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 80ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 66ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 70ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads 200 in 74ms (compile: 1786551184.6s, render: 50ms)
+ GET /openai-ads 200 in 74ms (compile: 1786551184.6s, render: 51ms)
+ GET /services?_rsc=tyN2X9pi-Ahd_ene 200 in 44ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 49ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /contact?_rsc=tyN2X9pi-Ahd_ene 200 in 98ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /home?_rsc=h3TpfQ0FYh4cR_A6 200 in 108ms (compile: 1786551184.6s, render: 0ms)
+ GET /api/site/section-backgrounds 200 in 19ms
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+ GET /vlog?_rsc=CYckvU-u4yZWRVPm 200 in 110ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin 200 in 237ms (compile: 1786551184.6s, render: 216ms)
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 48ms
+ GET /api/admin/visibility 200 in 53ms
+ GET /api/admin/section-order 200 in 55ms
+ GET /api/admin/vlogs 200 in 52ms
+ GET /api/admin/sections 200 in 54ms
+ GET /api/admin/contact-submissions?limit=100 200 in 58ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 28ms
+ GET /api/admin/deletions 200 in 27ms
+ GET /api/admin/visibility 200 in 30ms
+[reference:subpage-rendered] { variant: 'occam', section: 'about' }
+ GET /occamdata/about 200 in 66ms (compile: 1786551184.6s, render: 39ms)
+ GET /admin 200 in 47ms (compile: 1786551184.6s, render: 29ms)
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 41ms
+ GET /api/admin/vlogs 200 in 43ms
+ GET /api/admin/visibility 200 in 43ms
+ GET /api/admin/section-order 200 in 42ms
+ GET /api/admin/sections 200 in 43ms
+ GET /api/admin/contact-submissions?limit=100 200 in 47ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 19ms
+ GET /api/admin/deletions 200 in 18ms
+ GET /api/admin/visibility 200 in 20ms
+[2m오전 2:16:57[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:16:57[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2mapp/admin/admin-shell.tsx[22m
+[2m오전 2:16:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/admin/admin-shell.tsx[22m
+[vite] program reload
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/contact-submissions?limit=100 200 in 238ms
+ GET /api/admin/pages 200 in 240ms
+ GET /api/admin/visibility 200 in 233ms
+ GET /api/admin/sections 200 in 235ms
+ GET /api/admin/vlogs 200 in 232ms
+ GET /api/admin/section-order 200 in 234ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 38ms
+ GET /api/admin/deletions 200 in 40ms
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/visibility 200 in 39ms
+ GET /api/admin/contact-submissions?limit=100 200 in 41ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 21ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 28ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 31ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/section-order 200 in 41ms
+ GET /api/admin/vlogs 200 in 39ms
+ GET /api/admin/sections 200 in 41ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 42ms
+ GET /api/admin/visibility 200 in 37ms
+ GET /api/admin/contact-submissions?limit=100 200 in 49ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 46ms
+ GET /api/admin/vlogs 200 in 45ms
+ GET /api/admin/section-order 200 in 46ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 42ms
+ GET /api/admin/deletions 200 in 41ms
+ GET /api/admin/visibility 200 in 43ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/visibility 200 in 42ms
+ GET /api/admin/contact-submissions?limit=100 200 in 45ms
+ GET /api/admin/pages 200 in 46ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 43ms
+ GET /api/admin/vlogs 200 in 43ms
+ GET /api/admin/section-order 200 in 43ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 36ms
+ GET /api/admin/visibility 200 in 36ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 42ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 48ms
+ GET /api/admin/deletions 200 in 48ms
+ GET /api/admin/visibility 200 in 47ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/section-order 200 in 40ms
+ GET /api/admin/vlogs 200 in 37ms
+ GET /api/admin/sections 200 in 40ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/visibility 200 in 39ms
+ GET /api/admin/deletions 200 in 38ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 49ms
+ GET /api/admin/visibility 200 in 48ms
+ GET /api/admin/contact-submissions?limit=100 200 in 50ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 78ms
+ GET /api/admin/visibility 200 in 78ms
+ GET /api/admin/sections 200 in 77ms
+ GET /api/admin/vlogs 200 in 73ms
+ GET /api/admin/sections 200 in 78ms
+ GET /api/admin/section-order 200 in 78ms
+ GET /api/admin/section-order 200 in 78ms
+ GET /api/admin/vlogs 200 in 76ms
+ GET /api/admin/contact-submissions?limit=100 200 in 85ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 66ms
+ GET /api/admin/deletions 200 in 65ms
+ GET /api/admin/visibility 200 in 70ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/visibility 200 in 36ms
+ GET /api/admin/visibility 200 in 37ms
+ GET /api/admin/visibility 200 in 37ms
+ GET /api/admin/deletions 200 in 37ms
+ GET /api/admin/contact-submissions?limit=100 200 in 37ms
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 50ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 26ms
+ GET /api/admin/sections 200 in 26ms
+ GET /api/admin/vlogs 200 in 26ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 37ms
+ GET /api/admin/visibility 200 in 39ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 39ms
+[2m오전 2:17:13[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:17:13[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2mapp/admin/admin-shell.tsx[22m
+[2m오전 2:17:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/admin/admin-shell.tsx[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/visibility 200 in 62ms
+ GET /api/admin/sections 200 in 61ms
+ GET /api/admin/sections 200 in 205ms
+ GET /api/admin/visibility 200 in 207ms
+ GET /api/admin/section-order 200 in 203ms
+ GET /api/admin/vlogs 200 in 202ms
+ GET /api/admin/contact-submissions?limit=100 200 in 213ms
+ GET /api/admin/contact-submissions?limit=100 200 in 71ms
+ GET /api/admin/pages 200 in 212ms
+ GET /api/admin/pages 200 in 70ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 74ms
+ GET /api/admin/vlogs 200 in 74ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/visibility 200 in 60ms
+ GET /api/admin/visibility 200 in 61ms
+ GET /api/admin/visibility 200 in 61ms
+ GET /api/admin/visibility 200 in 62ms
+ GET /api/admin/deletions 200 in 59ms
+ GET /api/admin/visibility 200 in 63ms
+ GET /api/admin/contact-submissions?limit=100 200 in 62ms
+ GET /api/admin/contact-submissions?limit=100 200 in 63ms
+ GET /api/admin/pages 200 in 67ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 88ms
+ GET /api/admin/deletions 200 in 91ms
+ GET /api/admin/visibility 200 in 89ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/visibility 200 in 67ms
+ GET /api/admin/vlogs 200 in 54ms
+ GET /api/admin/vlogs 200 in 55ms
+ GET /api/admin/section-order 200 in 53ms
+ GET /api/admin/sections 200 in 55ms
+ GET /api/admin/visibility 200 in 76ms
+ GET /api/admin/section-order 200 in 60ms
+ GET /api/admin/contact-submissions?limit=100 200 in 80ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/sections 200 in 63ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 65ms
+ GET /api/admin/visibility 200 in 65ms
+ GET /api/admin/deletions 200 in 65ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 38ms
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/vlogs 200 in 35ms
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/sections 200 in 38ms
+ GET /api/admin/section-order 200 in 38ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 30ms
+ GET /api/admin/contact-submissions?limit=100 200 in 31ms
+ GET /api/admin/deletions 200 in 34ms
+ GET /api/admin/deletions 200 in 35ms
+ GET /api/admin/visibility 200 in 34ms
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 42ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/sections 200 in 33ms
+ GET /api/admin/visibility 200 in 33ms
+ GET /api/admin/visibility 200 in 33ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 46ms
+ GET /api/admin/section-order 200 in 47ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 46ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 45ms
+ GET /api/admin/visibility 200 in 46ms
+ GET /api/admin/sections 200 in 45ms
+ GET /api/admin/section-order 200 in 33ms
+ GET /api/admin/deletions 200 in 30ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 38ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 39ms
+ GET /api/admin/visibility 200 in 43ms
+ GET /api/admin/deletions 200 in 42ms
+ GET /api/admin/visibility 200 in 43ms
+ GET /api/admin/contact-submissions?limit=100 200 in 42ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 43ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/sections 200 in 32ms
+ GET /api/admin/visibility 200 in 30ms
+ GET /api/admin/section-order 200 in 32ms
+ GET /api/admin/vlogs 200 in 32ms
+ GET /api/admin/visibility 200 in 33ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 28ms
+[2m오전 2:17:21[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:17:21[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2mapp/admin/admin-shell.tsx[22m
+[2m오전 2:17:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/admin/admin-shell.tsx[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 204ms
+ GET /api/admin/sections 200 in 200ms
+ GET /api/admin/visibility 200 in 203ms
+ GET /api/admin/vlogs 200 in 197ms
+ GET /api/admin/section-order 200 in 199ms
+ GET /api/admin/contact-submissions?limit=100 200 in 210ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 32ms
+ GET /api/admin/visibility 200 in 33ms
+ GET /api/admin/visibility 200 in 33ms
+ GET /api/admin/deletions 200 in 32ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 34ms
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 46ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 30ms
+ GET /api/admin/visibility 200 in 30ms
+ GET /api/admin/visibility 200 in 30ms
+ GET /api/admin/vlogs 200 in 29ms
+ GET /api/admin/section-order 200 in 30ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 36ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 42ms
+ GET /api/admin/visibility 200 in 42ms
+ GET /api/admin/sections 200 in 40ms
+ GET /api/admin/contact-submissions?limit=100 200 in 46ms
+ GET /api/admin/contact-submissions?limit=100 200 in 46ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 80ms
+ GET /api/admin/section-order 200 in 84ms
+ GET /api/admin/section-order 200 in 85ms
+ GET /api/admin/sections 200 in 80ms
+ GET /api/admin/visibility 200 in 82ms
+ GET /api/admin/vlogs 200 in 80ms
+ GET /api/admin/contact-submissions?limit=100 200 in 85ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 58ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 74ms
+ GET /api/admin/visibility 200 in 78ms
+ GET /api/admin/visibility 200 in 78ms
+ GET /api/admin/visibility 200 in 78ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 63ms
+ GET /api/admin/sections 200 in 67ms
+ GET /api/admin/visibility 200 in 67ms
+ GET /api/admin/visibility 200 in 67ms
+ GET /api/admin/visibility 200 in 68ms
+ GET /api/admin/deletions 200 in 67ms
+ GET /api/admin/contact-submissions?limit=100 200 in 66ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 67ms
+ GET /api/admin/section-order 200 in 77ms
+ GET /api/admin/vlogs 200 in 70ms
+ GET /api/admin/visibility 200 in 70ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 77ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/visibility 200 in 70ms
+ GET /api/admin/sections 200 in 74ms
+ GET /api/admin/section-order 200 in 74ms
+ GET /api/admin/deletions 200 in 74ms
+ GET /api/admin/deletions 200 in 74ms
+ GET /api/admin/vlogs 200 in 73ms
+ GET /api/admin/visibility 200 in 75ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 82ms
+ GET /api/admin/pages 200 in 82ms
+ GET /api/admin/visibility 200 in 79ms
+ GET /api/admin/deletions 200 in 83ms
+ GET /api/admin/contact-submissions?limit=100 200 in 83ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/sections 200 in 54ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 35ms
+ GET /api/admin/section-order 200 in 36ms
+ GET /api/admin/sections 200 in 34ms
+ GET /api/admin/visibility 200 in 35ms
+ GET /api/admin/vlogs 200 in 34ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 36ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 24ms
+ GET /api/admin/visibility 200 in 25ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 35ms
+ GET /api/admin/deletions 200 in 34ms
+ GET /api/admin/visibility 200 in 36ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 28ms
+ GET /admin 200 in 203ms (compile: 1786551184.6s, render: 183ms)
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 44ms
+ GET /api/admin/section-order 200 in 41ms
+ GET /api/admin/visibility 200 in 43ms
+ GET /api/admin/sections 200 in 43ms
+ GET /api/admin/vlogs 200 in 41ms
+ GET /api/admin/contact-submissions?limit=100 200 in 46ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/deletions 200 in 16ms
+ GET /api/admin/visibility 200 in 15ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 22ms
+[2m오전 2:17:49[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:17:49[22m [36m[1m[vite][22m[39m [34m[2m(ssr)[22m[39m [32mpage reload [39m[2mapp/admin/admin-shell.tsx[22m
+[2m오전 2:17:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/admin/admin-shell.tsx[22m
+[vite] program reload
+[vite] hot updated:  virtual:vinext-rsc-entry
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 291ms
+ GET /api/admin/pages 200 in 99ms
+ GET /api/admin/visibility 200 in 279ms
+ GET /api/admin/sections 200 in 266ms
+ GET /api/admin/section-order 200 in 263ms
+ GET /api/admin/visibility 200 in 103ms
+ GET /api/admin/vlogs 200 in 100ms
+ GET /api/admin/sections 200 in 104ms
+ GET /api/admin/section-order 200 in 104ms
+ GET /api/admin/contact-submissions?limit=100 200 in 304ms
+ GET /api/admin/contact-submissions?limit=100 200 in 294ms
+ GET /api/admin/contact-submissions?limit=100 200 in 110ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/section-order 200 in 56ms
+ GET /api/admin/deletions 200 in 55ms
+ GET /api/admin/sections 200 in 56ms
+ GET /api/admin/contact-submissions?limit=100 200 in 58ms
+ GET /api/admin/pages 200 in 61ms
+ GET /api/admin/pages 200 in 61ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/vlogs 200 in 78ms
+ GET /api/admin/visibility 200 in 77ms
+ GET /api/admin/visibility 200 in 78ms
+ GET /api/admin/visibility 200 in 79ms
+ GET /api/admin/visibility 200 in 79ms
+ GET /api/admin/visibility 200 in 80ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 60ms
+ GET /api/admin/visibility 200 in 59ms
+ GET /api/admin/vlogs 200 in 61ms
+ GET /api/admin/vlogs 200 in 61ms
+ GET /api/admin/visibility 200 in 61ms
+ GET /api/admin/section-order 200 in 62ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 62ms
+ GET /api/admin/deletions 200 in 60ms
+ GET /api/admin/visibility 200 in 63ms
+ GET /api/admin/visibility 200 in 64ms
+ GET /api/admin/deletions 200 in 63ms
+ GET /api/admin/deletions 200 in 64ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 53ms
+ GET /api/admin/visibility 200 in 53ms
+ GET /api/admin/contact-submissions?limit=100 200 in 56ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 45ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/section-order 200 in 45ms
+ GET /api/admin/vlogs 200 in 44ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/deletions 200 in 37ms
+ GET /api/admin/visibility 200 in 39ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 38ms
+ GET /api/admin/contact-submissions?limit=100 200 in 40ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 45ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/sections 200 in 51ms
+ GET /api/admin/section-order 200 in 50ms
+ GET /api/admin/vlogs 200 in 49ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 38ms
+ GET /api/admin/visibility 200 in 39ms
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+ GET /api/admin/contact-submissions?limit=100 200 in 41ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/visibility 200 in 44ms
+ GET /api/admin/sections 200 in 42ms
+ GET /api/admin/pages 200 in 46ms
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/section-order 200 in 45ms
+ GET /api/admin/deletions 200 in 43ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 44ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 41ms
+ GET /api/admin/visibility 200 in 44ms
+ GET /api/admin/contact-submissions?limit=100 200 in 43ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 42ms
+ GET /api/admin/visibility 200 in 43ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/sections 200 in 41ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/deletions 200 in 35ms
+ GET /api/admin/section-order 200 in 35ms
+ GET /api/admin/vlogs 200 in 35ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 34ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 41ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 40ms
+[2m오전 2:17:55[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:17:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/admin/admin.css?direct, /app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[reference:subpage-rendered] { variant: 'occam', section: 'about' }
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+ GET /admin?_rsc 200 in 405ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata/about?_rsc 200 in 405ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata?_rsc 200 in 382ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 323ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 319ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 318ms (compile: 1786551184.7s, render: 0ms)
+ GET /about?_rsc 200 in 313ms (compile: 1786551184.7s, render: 0ms)
+ GET /services?_rsc 200 in 254ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 111ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /admin?_rsc 200 in 233ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/education?_rsc 200 in 237ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 236ms (compile: 1786551184.6s, render: 0ms)
+ GET /contact?_rsc 200 in 240ms (compile: 1786551184.7s, render: 0ms)
+ GET /vlog?_rsc 200 in 237ms (compile: 1786551184.7s, render: 0ms)
+ GET /home?_rsc 200 in 239ms (compile: 1786551184.7s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 99ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 103ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 101ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 100ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 103ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 147ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 102ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 102ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 104ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 114ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 96ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 67ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 34ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin 200 in 177ms (compile: 1786551184.5s, render: 165ms)
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 33ms
+ GET /api/admin/section-order 200 in 33ms
+ GET /api/admin/visibility 200 in 34ms
+ GET /api/admin/sections 200 in 33ms
+ GET /api/admin/contact-submissions?limit=100 200 in 37ms
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+ GET /api/admin/vlogs 200 in 38ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 16ms
+ GET /api/admin/visibility 200 in 16ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 21ms
+[reference:subpage-rendered] { variant: 'occam', section: 'about' }
+ GET /occamdata/about 200 in 111ms (compile: 1786551184.6s, render: 76ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'about' }
+ GET /occamdata/about 200 in 65ms (compile: 1786551184.6s, render: 44ms)
+ GET /admin 200 in 64ms (compile: 1786551184.6s, render: 46ms)
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 60ms
+ GET /api/admin/section-order 200 in 63ms
+ GET /api/admin/sections 200 in 61ms
+ GET /api/admin/vlogs 200 in 60ms
+ GET /api/admin/visibility 200 in 60ms
+ GET /api/admin/contact-submissions?limit=100 200 in 63ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 24ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/visibility 200 in 37ms
+ GET /api/admin/deletions 200 in 35ms
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+ GET /vlog 200 in 131ms (compile: 1786551184.6s, render: 78ms)
+ GET /admin 200 in 71ms (compile: 1786551184.6s, render: 47ms)
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/pages 200 in 56ms
+ GET /api/admin/contact-submissions?limit=100 200 in 61ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/visibility 200 in 80ms
+ GET /api/admin/vlogs 200 in 75ms
+ GET /api/admin/sections 200 in 80ms
+ GET /api/admin/section-order 200 in 79ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 46ms
+ GET /api/admin/visibility 200 in 48ms
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+ GET /api/admin/deletions 200 in 34ms
+ GET /admin 200 in 64ms (compile: 1786551184.6s, render: 48ms)
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[contact:admin-list-loaded] { user: 'local-admin@example.test', count: 0, unreadCount: 0 }
+[page:admin-load] { user: 'local-admin@example.test', count: 8 }
+ GET /api/admin/visibility 200 in 53ms
+ GET /api/admin/contact-submissions?limit=100 200 in 59ms
+ GET /api/admin/pages 200 in 58ms
+[section:admin-load] { user: 'local-admin@example.test', count: 8 }
+[vlog:admin-load] { user: 'local-admin@example.test', count: 3 }
+[section-order:admin-loaded] { user: 'local-admin@example.test', count: 1 }
+ GET /api/admin/sections 200 in 73ms
+ GET /api/admin/vlogs 200 in 72ms
+ GET /api/admin/section-order 200 in 74ms
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+[deletion:admin-load] { user: 'local-admin@example.test', count: 9 }
+[visibility:admin-load] { count: 14, user: 'local-admin@example.test' }
+ GET /api/admin/visibility 200 in 54ms
+ GET /api/admin/deletions 200 in 34ms
+ GET /api/admin/visibility 200 in 61ms
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services 200 in 60ms (compile: 1786551184.6s, render: 41ms)
+[2m오전 2:20:32[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:20:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[vlog:public-list-loaded] { count: 2 }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /services?_rsc 200 in 554ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 549ms (compile: 1786551184.8s, render: 0ms)
+ GET /admin?_rsc 200 in 548ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata/services?_rsc 200 in 546ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 545ms (compile: 1786551184.8s, render: 0ms)
+ GET /occamdata?_rsc 200 in 444ms (compile: 1786551184.7s, render: 0ms)
+ GET /vlog?_rsc 200 in 549ms (compile: 1786551185.0s, render: 0ms)
+ GET /home?_rsc 200 in 554ms (compile: 1786551185.0s, render: 0ms)
+ GET /admin?_rsc 200 in 243ms (compile: 1786551184.7s, render: 0ms)
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /occamdata/blog/subblog1?_rsc 200 in 165ms (compile: 1786551184.6s, render: 0ms)
+ GET /contact?_rsc 200 in 163ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/education?_rsc 200 in 163ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 179ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 166ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 171ms (compile: 1786551184.7s, render: 0ms)
+ GET /about?_rsc 200 in 172ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 96ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 94ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 95ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 92ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 94ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 94ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 69ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 70ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 80ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 101ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 103ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 84ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 33ms (compile: 1786551184.6s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services 200 in 37ms (compile: 1786551184.5s, render: 27ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services 200 in 53ms (compile: 1786551184.6s, render: 37ms)
+ GET /occamdata?_rsc=0CfWgnk_hcoLcL-j 200 in 48ms (compile: 1786551184.6s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services?_rsc=9QEbijTCzOeKY_yq 200 in 36ms (compile: 1786551184.5s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'about' }
+ GET /occamdata/about?_rsc=0CfWgnk_hcoLcL-j 200 in 41ms (compile: 1786551184.6s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services?_rsc=-zA6fsH1O6NEFDvT 200 in 41ms (compile: 1786551184.5s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'contact' }
+ GET /occamdata/contact?_rsc=0CfWgnk_hcoLcL-j 200 in 47ms (compile: 1786551184.5s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'blog' }
+ GET /occamdata/blog?_rsc=y3SabXSEhn2ZczGt 200 in 43ms (compile: 1786551184.6s, render: 0ms)
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+ GET /occamdata/blog/subblog1?_rsc=aURHZJNp27jdopj4 200 in 45ms (compile: 1786551184.6s, render: 0ms)
+[2m오전 2:21:05[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css, /@id/__x00__virtual:vinext-rsc-entry[22m
+[2m오전 2:21:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct, /app/reference-pages.css?direct[22m
+[vite] hot updated:  virtual:vinext-rsc-entry
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+[reference:subpage-rendered] { variant: 'occam', section: 'blog' }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /occamdata/services?_rsc 200 in 672ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 650ms (compile: 1786551184.9s, render: 0ms)
+ GET /occamdata?_rsc 200 in 658ms (compile: 1786551184.9s, render: 0ms)
+ GET /services?_rsc 200 in 662ms (compile: 1786551184.9s, render: 0ms)
+ GET /services/education?_rsc 200 in 658ms (compile: 1786551184.9s, render: 0ms)
+ GET /occamdata/blog?_rsc 200 in 648ms (compile: 1786551184.9s, render: 0ms)
+ GET /admin?_rsc 200 in 546ms (compile: 1786551184.9s, render: 0ms)
+ GET /contact?_rsc 200 in 642ms (compile: 1786551185.1s, render: 0ms)
+ GET /admin?_rsc 200 in 229ms (compile: 1786551184.7s, render: 0ms)
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /admin?_rsc 200 in 390ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 352ms (compile: 1786551184.7s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 366ms (compile: 1786551184.6s, render: 0ms)
+ GET /about?_rsc 200 in 354ms (compile: 1786551184.6s, render: 0ms)
+ GET /home?_rsc 200 in 359ms (compile: 1786551184.8s, render: 0ms)
+ GET /vlog?_rsc 200 in 370ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 369ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 158ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 156ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 162ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 169ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 164ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 219ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 133ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 135ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 133ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 168ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 196ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 113ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 75ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 68ms (compile: 1786551184.6s, render: 0ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services 200 in 80ms (compile: 1786551184.6s, render: 58ms)
+[reference:subpage-rendered] { variant: 'ads', section: 'services' }
+ GET /openai-ads/services 200 in 59ms (compile: 1786551184.6s, render: 38ms)
+[reference:subpage-rendered] { variant: 'occam', section: 'services' }
+ GET /occamdata/services?_rsc=aURHZJNp27jdopj4 200 in 73ms (compile: 1786551184.6s, render: 0ms)
+[2m오전 2:24:09[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:24:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+[vite] program reload
+[2m오전 2:24:09[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/@id/__x00__virtual:vinext-rsc-entry, /app/globals.css[22m
+[2m오전 2:24:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+ GET /occamdata/services?_rsc 404 in 1.6s
+[vite] hot updated:  virtual:vinext-rsc-entry
+[vite] program reload
+ GET /occamdata?_rsc 200 in 1.7s (compile: 1786551186.1s, render: 0ms)
+ GET /admin?_rsc 200 in 1.8s (compile: 1786551186.1s, render: 0ms)
+ GET /services?_rsc 200 in 1.8s (compile: 1786551186.1s, render: 0ms)
+ GET /about?_rsc 200 in 1.8s (compile: 1786551186.1s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 1.8s (compile: 1786551186.1s, render: 0ms)
+ GET /services/education?_rsc 200 in 1.8s (compile: 1786551186.1s, render: 0ms)
+ GET /admin?_rsc 200 in 1.7s (compile: 1786551186.1s, render: 0ms)
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+ GET /occamdata/services?_rsc 404 in 611ms
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+[vite] hot updated:  virtual:vinext-rsc-entry
+ GET /admin?_rsc 200 in 822ms (compile: 1786551185.1s, render: 0ms)
+ GET /admin?_rsc 200 in 683ms (compile: 1786551185.0s, render: 0ms)
+ GET /contact?_rsc 200 in 688ms (compile: 1786551185.1s, render: 0ms)
+ GET /vlog?_rsc 200 in 692ms (compile: 1786551185.1s, render: 0ms)
+ GET /home?_rsc 200 in 691ms (compile: 1786551185.1s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 700ms (compile: 1786551185.0s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 697ms (compile: 1786551185.0s, render: 0ms)
+ GET /occamdata?_rsc 200 in 107ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 109ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 113ms (compile: 1786551184.6s, render: 0ms)
+ GET /about?_rsc 200 in 112ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 328ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/education?_rsc 200 in 128ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 172ms (compile: 1786551184.7s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 176ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+ GET /services?_rsc 200 in 233ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 239ms (compile: 1786551184.6s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 238ms (compile: 1786551184.6s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] {
+  pageId: 'home',
+  sections: [
+    {
+      id: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+      sortOrder: 1,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    },
+    {
+      id: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+      sortOrder: 2,
+      templateId: 'editorialHero',
+      itemCount: 3,
+      blockCount: 0
+    }
+  ]
+}
+[section-order:public-resolved] {
+  pageId: 'home',
+  publishedSectionOrder: [
+    'home-section-05',
+    'home-section-01',
+    'home-section-02',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  visibleOrderedIds: [
+    'home-section-05',
+    'section-680292cb-339d-441d-a618-68e473d4dc60',
+    'home-section-04',
+    'home-section-03',
+    'home-section-06',
+    'section-f4570783-45a1-498a-ae57-47bdbffcc6d1'
+  ],
+  leadSectionsArePaired: false
+}
+[section:renderer-selected] {
+  sectionId: 'section-680292cb-339d-441d-a618-68e473d4dc60',
+  templateId: 'editorialHero'
+}
+[section:renderer-selected] {
+  sectionId: 'section-f4570783-45a1-498a-ae57-47bdbffcc6d1',
+  templateId: 'editorialHero'
+}
+ GET /occamdata?_rsc 200 in 264ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 225ms (compile: 1786551184.7s, render: 0ms)
+ GET /home?_rsc 200 in 271ms (compile: 1786551184.7s, render: 0ms)
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[reference:article-rendered] { variant: 'occam', slug: 'subblog1' }
+[visibility:server-render-loaded] { recordCount: 14 }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[vlog:public-list-loaded] { count: 2 }
+[section:public-loaded] { pageId: 'vlog', sections: [] }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[visibility:server-render-loaded] { recordCount: 14 }
+[navigation:published-loaded] { itemCount: 3, itemIds: [ 'home', 'contact', 'vlog' ] }
+[section:public-loaded] { pageId: 'contact', sections: [] }
+ GET /admin?_rsc 200 in 285ms (compile: 1786551184.7s, render: 0ms)
+ GET /admin?_rsc 200 in 282ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata/blog/subblog1?_rsc 200 in 311ms (compile: 1786551184.7s, render: 0ms)
+ GET /contact?_rsc 200 in 324ms (compile: 1786551184.8s, render: 0ms)
+ GET /vlog?_rsc 200 in 499ms (compile: 1786551184.8s, render: 0ms)
+ GET /services/ga4-setup?_rsc 200 in 294ms (compile: 1786551184.8s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 345ms (compile: 1786551184.7s, render: 0ms)
+ GET /occamdata?_rsc 200 in 136ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 138ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 119ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 124ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 143ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 142ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 111ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 114ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 137ms (compile: 1786551184.6s, render: 0ms)
+ GET /services?_rsc 200 in 137ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 136ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 151ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 125ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 132ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 134ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata?_rsc 200 in 117ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 118ms (compile: 1786551184.6s, render: 0ms)
+ GET /openai-ads?_rsc 200 in 117ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 61ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 46ms (compile: 1786551184.6s, render: 0ms)
+ GET /admin?_rsc 200 in 47ms (compile: 1786551184.6s, render: 0ms)
+ GET /occamdata/services 404 in 15ms
+ GET /occamdata/services 404 in 7ms
+ GET / 308 in 20ms
+ GET /occamdata/services 404 in 7ms
+[2m오전 2:25:27[22m [36m[1m[vite][22m[39m [34m[2m(rsc)[22m[39m [32mhmr update [39m[2m/app/globals.css[22m
+[2m오전 2:25:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/app/globals.css?direct[22m
+ GET /occamdata/services 404 in 107ms
+ GET /occamdata/services 404 in 7ms

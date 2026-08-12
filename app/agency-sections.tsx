@@ -600,7 +600,7 @@ export function AgencySections({ visibleSectionIds, sectionOrder }: { visibleSec
             className="agency-contact-row"
             data-motion-item="06-contact"
           >
-            <a href="mailto:hello@aether.studio">hello@aether.studio</a>
+            <a href="mailto:hello@review-inhouse.example">hello@review-inhouse.example</a>
             <p>
               Seoul · Everywhere
               <br />

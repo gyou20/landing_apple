@@ -5,79 +5,36 @@ import "./globals.css";
 import "./route-pages.css";
 import "./admin/admin.css";
 import { PerformanceDiagnostics } from "./performance-diagnostics";
+import { PublicScriptTags } from "./public-script-tags";
+import { getContentPageDb } from "../db/content-pages";
+import { getSiteSeoSettings } from "../db/site-settings";
 
-const geist = Geist({
-  variable: "--font-geist",
-  subsets: ["latin"],
-});
+const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
-  const forwardedHost = requestHeaders.get("x-forwarded-host");
-  const requestHost =
-    forwardedHost?.split(",")[0]?.trim() ||
-    requestHeaders.get("host") ||
-    "localhost:3000";
-  const forwardedProtocol = requestHeaders
-    .get("x-forwarded-proto")
-    ?.split(",")[0]
-    ?.trim();
-  const protocol =
-    forwardedProtocol === "http" || forwardedProtocol === "https"
-      ? forwardedProtocol
-      : requestHost.startsWith("localhost")
-        ? "http"
-        : "https";
+  const requestHost = requestHeaders.get("x-forwarded-host")?.split(",")[0]?.trim() || requestHeaders.get("host") || "localhost:3000";
+  const forwardedProtocol = requestHeaders.get("x-forwarded-proto")?.split(",")[0]?.trim();
+  const protocol = forwardedProtocol === "http" || forwardedProtocol === "https" ? forwardedProtocol : requestHost.startsWith("localhost") ? "http" : "https";
   const metadataBase = new URL(`${protocol}://${requestHost}`);
-  const socialImage = new URL("/og.png", metadataBase).toString();
-
+  const fallbackImage = new URL("/og.png", metadataBase).toString();
+  let seo = { title: "리뷰인하우스", description: "리뷰인하우스의 서비스와 인사이트를 소개합니다.", ogTitle: "리뷰인하우스", ogDescription: "리뷰인하우스의 서비스와 인사이트를 소개합니다.", ogImage: fallbackImage };
+  try {
+    const settings = await getSiteSeoSettings(await getContentPageDb());
+    seo = { title: settings.title || seo.title, description: settings.description || seo.description, ogTitle: settings.ogTitle || settings.title || seo.ogTitle, ogDescription: settings.ogDescription || settings.description || seo.ogDescription, ogImage: settings.ogImage ? new URL(settings.ogImage, metadataBase).toString() : seo.ogImage };
+  } catch (error) {
+    console.warn("[seo:public-settings-fallback]", { error });
+  }
   return {
     metadataBase,
-    title: {
-      default: "Aether One",
-      template: "%s | Aether",
-    },
-    description:
-      "정교한 티타늄 디자인과 몰입감 있는 디스플레이를 담은 Aether One.",
-    icons: {
-      icon: "/favicon.svg",
-      shortcut: "/favicon.svg",
-    },
-    openGraph: {
-      title: "Aether One Pro | 깊이를 넘어, 경험이 되다.",
-      description:
-        "티타늄의 정교함과 몰입감 있는 디스플레이를 담은 Aether One Pro.",
-      type: "website",
-      images: [
-        {
-          url: socialImage,
-          width: 1200,
-          height: 630,
-          alt: "Aether One Pro 스마트폰",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: "Aether One Pro | 깊이를 넘어, 경험이 되다.",
-      description:
-        "티타늄의 정교함과 몰입감 있는 디스플레이를 담은 Aether One Pro.",
-      images: [socialImage],
-    },
+    title: { default: seo.title, template: "%s | 리뷰인하우스" },
+    description: seo.description,
+    icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+    openGraph: { title: seo.ogTitle, description: seo.ogDescription, type: "website", images: [{ url: seo.ogImage, width: 1200, height: 630, alt: "리뷰인하우스 미리보기" }] },
+    twitter: { card: "summary_large_image", title: seo.ogTitle, description: seo.ogDescription, images: [seo.ogImage] },
   };
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="ko">
-      <body className={geist.variable}>
-        <PerformanceDiagnostics />
-        {children}
-      </body>
-    </html>
-  );
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="ko"><body className={geist.variable}><PublicScriptTags placement="head" /><PublicScriptTags placement="body-start" /><PerformanceDiagnostics />{children}<PublicScriptTags placement="body-end" /></body></html>;
 }
