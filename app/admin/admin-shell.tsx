@@ -93,10 +93,27 @@ const PUBLIC_DEFAULT = { menuVisible: true, searchIndexable: true };
 const DRAFT_VLOG_DEFAULT = { menuVisible: false, searchIndexable: false };
 
 const INITIAL_PAGES: AdminPageItem[] = [
+  { id: "occamdata", title: "Occamdata형 서비스", slug: "/occamdata", type: "Reference landing", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "occamdata-hero", title: "Orange Hero" }, { id: "occamdata-services", title: "Services" }, { id: "occamdata-customers", title: "함께한 고객사" }, { id: "occamdata-cta", title: "CTA" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
+  { id: "occamdata-services", title: "Occamdata형 Services", slug: "/occamdata/services", type: "Reference subpage", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "occam-services-hero", title: "Services Hero" }, { id: "occam-services-cards", title: "Service Cards" }, { id: "occam-services-customers", title: "함께한 고객사" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
+  { id: "occamdata-about", title: "Occamdata형 About", slug: "/occamdata/about", type: "Reference subpage", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "occam-about-hero", title: "About Hero" }, { id: "occam-about-story", title: "About Story" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
+  { id: "occamdata-contact", title: "Occamdata형 Contact", slug: "/occamdata/contact", type: "Reference subpage", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "occam-contact-hero", title: "Contact Hero" }, { id: "occam-contact-form", title: "Contact Form" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
+  { id: "occamdata-blog", title: "Occamdata형 Blog", slug: "/occamdata/blog", type: "Reference subpage", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "occam-blog-hero", title: "Blog Hero" }, { id: "occam-blog-list", title: "Blog List" }, { id: "occam-blog-subscribe", title: "Blog Subscribe" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
   { id: "home", title: "Home", slug: "/home", type: "홈페이지", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "home-section-01", title: "Section 01" }, { id: "home-section-02", title: "Section 02" }, { id: "home-section-03", title: "Section 03" }, { id: "home-section-04", title: "Section 04" }, { id: "home-section-05", title: "Section 05" }, { id: "home-section-06", title: "Section 06" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
   { id: "contact", title: "Contact", slug: "/contact", type: "Contact", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "contact-intro", title: "Contact intro" }, { id: "contact-form", title: "Contact form" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
   { id: "vlog", title: "Vlog", slug: "/vlog", type: "Vlog index", status: "published", visibility: PUBLIC_DEFAULT, sections: [{ id: "vlog-intro", title: "Vlog intro" }, { id: "vlog-article-list", title: "Article list" }].map((section) => ({ ...section, visibility: PUBLIC_DEFAULT })) },
 ];
+
+INITIAL_PAGES.push(
+  ...[
+    ["/occamdata/services/ga4-setup", "Occamdata GA4 구축·컨설팅"],
+    ["/occamdata/services/education", "Occamdata GA4/GTM 교육"],
+    ["/occamdata/blog/subblog1", "Occamdata Blog · GA4 시작하기"],
+    ["/occamdata/blog/subblog2", "Occamdata Blog · GTM 이벤트 설정"],
+    ["/occamdata/blog/google-tag-manager/943", "Occamdata Blog · GA4 시작하기"],
+    ["/occamdata/blog/google-tag-manager/1887", "Occamdata Blog · GA4 이벤트 수정"],
+    ["/occamdata/blog/google-tag-manager/2003", "Occamdata Blog · 맞춤 측정기준"],
+  ].map(([slug, title], index) => ({ id: `occamdata-detail-${index}`, title, slug, type: "Reference article" as const, status: "published" as const, visibility: PUBLIC_DEFAULT, sections: [{ id: `occam-detail-${index}-thumbnail`, title: "Thumbnail", visibility: PUBLIC_DEFAULT }, { id: `occam-detail-${index}-body`, title: "Post Body", visibility: PUBLIC_DEFAULT }, { id: `occam-detail-${index}-nav`, title: "Previous / Next", visibility: PUBLIC_DEFAULT }] })),
+);
 
 const INITIAL_ARTICLES: AdminArticle[] = [
   { id: "brand-strategy", title: "좋은 브랜드는 무엇을 반복하는가", slug: "brand-strategy", category: "Brand Strategy", status: "draft", summary: "브랜드가 오래 기억되는 방식에 대한 기록입니다.", body: "", visibility: DRAFT_VLOG_DEFAULT },
